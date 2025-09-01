@@ -1,0 +1,92 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "about": "Go to the about page"
+  },
+  "LoginPage": {
+  "title": "Welcome Back!",
+  "description": "Sign in to access your dashboard and continue optimizing your QA process.",
+  "usernameLabel": "Username",
+  "usernamePlaceholder": "Enter your username",
+  "passwordLabel": "Password",
+  "forgotPassword": "Forgot Password?",
+  "loginButton": "Sign In",
+  "signupPrompt": "Don’t have an Account?",
+  "signupLink": "Sign Up",
+  "captchaFailed": "Captcha verification failed.",
+  "loginFailed": "Login failed",
+  "success": "Success",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "marketingTitle": "Revolutionize QA with \nSmarter Automation",
+  "testimonial": "“SoftQA has completely transformed our testing process. It’s reliable, efficient, and ensures our releases are always top-notch.”",
+  "testimonialAuthor": "Michael Carter",
+  "testimonialRole": "Software Engineer at DevCore",
+  "joinTeams": "Join 1K Teams",
+  
+  "verifyTitle": "Verify New Device",
+  "verifyDescription": "We’ve sent a verification code to your email. Please enter it below to continue.",
+  "verificationCodeLabel": "Verification Code",
+  "verificationCodePlaceholder": "Enter the 6-digit code",
+  "resendCode": "Resend Code",
+  "didNotReceiveCode": "Didn’t receive the code?"
+}
+,
+ "SignupPage": {
+  "title": "Sign Up",
+  "description": "Create your account by filling the form below",
+  "usernameLabel": "Username",
+  "usernamePlaceholder": "Your username",
+  "emailLabel": "Email",
+  "emailPlaceholder": "you@example.com",
+  "passwordLabel": "Password",
+  "confirmPasswordLabel": "Confirm Password",
+  "signUpButton": "Sign Up",
+  "alreadyHaveAccount": "Already have an account?",
+  "loginLink": "Login",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithGithub": "Continue with Github"
+  },
+  "Navbar": {
+    "home": "Home",
+    "about": "About",
+    "login": "Login",
+    "register": "Register",
+    "darkModeToggle": "Toggle dark mode",
+    "languageLabel": "Language"
+  },
+  "VerifyEmailPage": {
+    "verifyingTitle": "Verifying your account...",
+    "verifyingDescription": "Please wait while we verify your email address.",
+    "verificationSuccessTitle": "Verification Successful!",
+    "verificationSuccessMessage": "Your account has been verified. You can now log in.",
+    "goToLogin": "Go to Login",
+    "verificationFailedTitle": "Verification Failed",
+    "verificationFailedMessage": "The verification link is invalid or has expired. Please request a new verification email.",
+    "missingParams": "Missing verification parameters. Please use the link from your email.",
+    "requestNewLink": "Request New Link",
+    "sending": "Sending...",
+    "linkSentMessage": "A new verification link has been sent to your email.",
+    "linkFailedMessage": "Failed to send the verification link. Please try again.",
+    "emailAlreadyVerified": "Your email address has already been verified. You can log in to your account."
+  },
+  "ResetPassword": {
+    "title": "Reset Password",
+    "description": "Enter your new password below.",
+    "passwordLabel": "New Password",
+    "passwordPlaceholder": "Enter new password",
+    "confirmPasswordLabel": "Confirm Password",
+    "confirmPasswordPlaceholder": "Confirm new password",
+    "resetButton": "Reset Password",
+    "backToLogin": "Back to Login",
+    "requestNewReset": "Request New Password Reset",
+    "authError": "Invalid or missing reset token. Please request a new password reset link.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordTooShort": "Password must be at least 8 characters long.",
+    "successMessage": "Password reset successfully.",
+    "errorMessage": "An error occurred. Please try again.",
+    "tokenExpired": "Reset token has expired or is invalid. Please request a new password reset.",
+    "marketingTitle": "Secure Password Reset",
+    "marketingDescription": "Your security is our priority. Reset your password safely and securely."
+   }
+}
